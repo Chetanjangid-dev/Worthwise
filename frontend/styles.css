@@ -1655,4 +1655,52 @@ html[data-theme="light"] .landing-nav{ background:rgba(255,255,255,0.8); }
    under/over the login card. */
 #view-auth .page-header .page-sub,
 #view-auth #auth-status{ margin-left:auto; margin-right:auto; text-align:center; }
-#view-auth #auth-status{ max-width:min(68ch, 100%); }
+#view-auth #auth-status{ max-width:min(68ch, 100%); }
+
+/* ==========================================================================
+   AI Pending Box (Shimmer placeholder while AI response is loading)
+   ========================================================================== */
+.ai-pending-box {
+  padding: 8px 0 6px;
+}
+.ai-pending-pulse {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.ai-pending-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--indigo);
+  box-shadow: 0 0 10px var(--indigo);
+  animation: aiPulse 1.4s ease-in-out infinite;
+  flex-shrink: 0;
+}
+.ai-pending-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+.ai-skeleton-shimmer {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.ai-skel-bar {
+  height: 12px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, var(--surface-sunk) 25%, var(--border-strong) 50%, var(--surface-sunk) 75%);
+  background-size: 200% 100%;
+  animation: aiShimmer 1.8s ease-in-out infinite;
+}
+@keyframes aiPulse {
+  0%, 100% { transform: scale(0.9); opacity: 0.6; }
+  50% { transform: scale(1.25); opacity: 1; }
+}
+@keyframes aiShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
