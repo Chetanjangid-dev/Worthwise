@@ -2,7 +2,7 @@
 
 **A personal purchase decision engine that answers one question: _"Should I buy this right now?"_**
 
-🔗 **Live demo:** https://worthwise-topaz.vercel.app/
+🔗 **Live demo:** [https://worthwise-topaz.vercel.app/](https://l1nq.com/worthwise)
 
 Worth Wise looks at your income, expenses, savings, emergency fund and goals, then tells you whether to **Buy Now**, **Wait**, **Consider an Alternative**, or **Don't Buy**, with clear reasons, a safe price range and a suggested wait time.
 
